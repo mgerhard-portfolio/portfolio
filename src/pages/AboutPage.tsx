@@ -68,7 +68,8 @@ function AboutPage() {
           >
             Experienced in collaborating across design and engineering teams to
             establish reusable component systems, optimize frontend performance,
-            and ensure design fidelity.
+            maintain quality standards through testing, and ensure design
+            fidelity.
           </SideBarText>
 
           <SideBarText
@@ -76,7 +77,8 @@ function AboutPage() {
             icon={<MdOutlinePsychology size={32} />}
           >
             Combining a user-centered design mindset with deep technical
-            execution to deliver intuitive, seamless digital product workflow.
+            execution to deliver intuitive, tested, and seamless digital product
+            workflow.
           </SideBarText>
         </div>
       </div>
