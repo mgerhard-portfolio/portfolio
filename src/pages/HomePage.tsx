@@ -33,10 +33,7 @@ function HomePage() {
           <div
             className={`text-2xl max-w-2xl tracking-wide sm:text-2xl text-[${darkMode ? color.background : color.text}]`}
           >
-            I am a passionate Software Engineer dedicated to creating intuitive,
-            accessible, and efficient digital experiences. I am currently
-            seeking a Frontend, Test, or UX Engineer role to bridge the gap
-            between design, frontend architecture, and quality assurance.
+            I am a Software Engineer with a B.S. in Computer Science and 8 years of experience building intuitive, accessible web applications and improving system workflows. I am currently seeking a Systems Analyst, Application Analyst, or UX/Frontend Engineer role where I can bridge the gap between user needs, technical requirements, and reliable software solutions.
           </div>
           <ContactSection />
         </div>

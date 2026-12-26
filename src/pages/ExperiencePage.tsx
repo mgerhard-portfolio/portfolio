@@ -2,7 +2,7 @@ import { useContext } from "react";
 import { ResumeExperienceSection } from "../components/ResumeExperienceSection";
 import { SettingsContext } from "../context/SettingsContext";
 import { color } from "../theme/color-scheme";
-import GirlCodeHeart from "../components/icons/GirlCodeHeart";
+// import GirlCodeHeart from "../components/icons/GirlCodeHeart";
 
 function ExperiencePage() {
   const { darkMode } = useContext(SettingsContext);
@@ -23,10 +23,10 @@ function ExperiencePage() {
         </div>
 
         {/* Center Avatar Below Title */}
-        <GirlCodeHeart
+        {/* <GirlCodeHeart
           className="w-40 h-40 shrink-0 mx-auto"
           color={darkMode ? color.background : color.text}
-        />
+        /> */}
         <div className="flex flex-col gap-16">
           {/* <WomenInTech
           className="w-40 h-40 shrink-0 mx-auto"
